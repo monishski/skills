@@ -18,6 +18,8 @@ npx skills add monishski/skills --skill react-components          # just one
 | `react-components` | Component layout and order, early returns, state ownership, props, when to extract |
 | `react-query-hooks` | Query and mutation hooks, query key factories, invalidation, loading/empty/error flags |
 | `api-client` | An axios wrapper, a client that unwraps the API's response format, typed endpoint functions |
+| `routing` | `get*Path` and `get*Url` helpers, query strings built with the page's own parsers, active links |
+| `typescript-style` | Helper naming and placement, constants, types without casts, control flow, comments |
 
 ### Git and pull requests
 

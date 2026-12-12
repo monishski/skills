@@ -178,6 +178,16 @@ export type MerchantsCardProps = {
 };
 ```
 
+- Name props after the domain, not the data shape. A reader of the parent should know what's passed without opening the child:
+
+```tsx
+// ✅
+<MerchantFilter merchantGroupIds={merchantGroupIds} dateRange={dateRange} minDate={minDate} />
+
+// ❌ Ids of what? A range of what?
+<MerchantFilter ids={merchantGroupIds} range={dateRange} min={minDate} />
+```
+
 - Name a prop right the first time. Don't rename it on destructure (`{ scrollbar: showScrollbar }`). Call it `showScrollbar`.
 - Defaults go in the signature, not in a check later:
 
