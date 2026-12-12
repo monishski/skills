@@ -1,15 +1,25 @@
 # skills
 
-Agent skills for git and pull-request workflow. They work with any agent that supports the [Agent Skills](https://skills.sh) format.
+Agent skills for front-end work and the git and pull-request workflow around it. They work with any agent that supports the [Agent Skills](https://skills.sh) format.
 
 ## Install
 
 ```sh
 npx skills add monishski/skills                                   # all skills
-npx skills add monishski/skills --skill git-commit-messages       # just one
+npx skills add monishski/skills --skill react-components          # just one
 ```
 
 ## Skills
+
+### Front-end
+
+| Skill | What it covers |
+| --- | --- |
+| `react-components` | Component layout and order, early returns, state ownership, props, when to extract |
+| `react-query-hooks` | Query and mutation hooks, query key factories, invalidation, loading/empty/error flags |
+| `api-client` | An axios wrapper, a client that unwraps the API's response format, typed endpoint functions |
+
+### Git and pull requests
 
 | Skill | What it covers |
 | --- | --- |
