@@ -1,0 +1,29 @@
+README.md
+  s_0df48906a789fb::t_7df5fd96483217 21-22
+skills/typescript-style/SKILL.md
+  s_0df48906a789fb::t_a2f8413b8473e8 142,145-147
+  s_0df48906a789fb::t_778ba3bebc6e74 152,154-170,172,174-187,190
+  s_0df48906a789fb::t_1109ce14be8d84 1-141,143-144,148-151,153,171,173,188-189,191-232
+skills/routing/SKILL.md
+  s_0df48906a789fb::t_1645c69f6d644f 1-2,4-7,10-97
+  s_0df48906a789fb::t_9fa5bac176a041 3
+  s_0df48906a789fb::t_85511f886e7a53 8-9
+skills/react-components/SKILL.md
+  s_0df48906a789fb::t_816e04bb69129e 181-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "213a99642bf4b5e75b12cf5e74e0cd50be1d80fb",
+  "prompts": {},
+  "sessions": {
+    "s_0df48906a789fb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7ee2292e-9923-4fb8-be13-2def2bd2a48f",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
