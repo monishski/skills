@@ -1,8 +1,6 @@
 ---
 name: component-library
 description: Building a React component library on headless libraries (Base UI, React Aria) with Tailwind and tailwind-variants — component files, composition, controlled form controls, variants and slots, design tokens, and Storybook stories. Use when creating or changing a library component, a .variants.ts file, a token file or a story.
-metadata:
-  internal: true
 ---
 
 # Component library

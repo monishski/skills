@@ -1,8 +1,6 @@
 ---
 name: tailwind-styling
 description: Markup and Tailwind classes in an app built on a component library — primitives over raw elements, design tokens over raw values, loading/empty/error visuals, consistency between controls and pixel-parity checks. Use when writing JSX or classNames, or building a UI state.
-metadata:
-  internal: true
 ---
 
 # Tailwind styling

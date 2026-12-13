@@ -1,8 +1,6 @@
 ---
 name: next-route-handlers
 description: Next.js App Router route handlers — composable with* middlewares, one response envelope, Zod validation, scoping every query to the signed-in tenant, list endpoints (paging, sort, search, filters) and Drizzle queries. Use when adding or changing a route handler or the query it runs.
-metadata:
-  internal: true
 ---
 
 # Next.js route handlers
