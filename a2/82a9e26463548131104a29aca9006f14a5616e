@@ -1,0 +1,19 @@
+skills/routing/SKILL.md
+  s_be35769f995073::t_4337d4f602fe22 3,86-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a282a9e26463548131104a29aca9006f14a5616e",
+  "prompts": {},
+  "sessions": {
+    "s_be35769f995073": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bfb99fc8-abfb-44e0-8403-d3302a0eda34",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Monish Vassantrai <m.vassantrai@gmail.com>"
+    }
+  }
+}
