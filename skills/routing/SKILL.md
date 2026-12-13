@@ -1,6 +1,6 @@
 ---
 name: routing
-description: Typed route helpers for apps whose router doesn't type routes itself (e.g. Next.js without typedRoutes) — one routing file with a get*Path and get*Url per page, query strings built with the page's own nuqs parsers, and the active-link check. Use when adding a page, linking to one, or navigating in code.
+description: Typed route helpers for apps whose router doesn't type routes itself (e.g. Next.js without typedRoutes) — one routing file with a get*Path and get*Url per page, query strings built with the page's own nuqs parsers, filters kept in the URL, and the active-link check. Use when adding a page, linking to one, navigating in code, or adding a filter, sort or page to the URL.
 ---
 
 # Routing
@@ -82,6 +82,31 @@ return `${getTransactionsPath()}?${queryString}`;
 // "/transactions?categoryIds=a&categoryIds=b": nuqs reads only "a".
 // With no params it also leaves a stray "?".
 ```
+
+## Filters in the URL
+
+A page's filters, sort and page number live in its search params, so a view can be shared, bookmarked and restored with Back. Read and write them together with `useQueryStates` and the page's parsers.
+
+- Anything that changes while typing (a search box) uses `history: "replace"`, so each keystroke doesn't add a history entry. Discrete choices (a filter, a sort, a page) push.
+- Debounce typed values before they reach a query (about 300ms). The input shows the raw value; the query gets the debounced one.
+- Changing a filter or the sort resets the page, by setting it to `null` in the same update.
+
+```ts
+const [{ page, ...filters }, setQueryStates] = useQueryStates(transactionsSearchParams, {
+  history: "push",
+});
+
+const setFilters = (values: Partial<typeof filters>) => setQueryStates({ ...values, page: null });
+
+const debouncedSearch = useDebouncedValue({ value: filters.search });
+```
+
+```ts
+// transactionsSearchParams
+search: parseAsString.withDefault("").withOptions({ history: "replace" }),
+```
+
+- State that only one component reads and nobody would share (a list's own search box, an open menu) stays in `useState`.
 
 ## Active navigation
 
